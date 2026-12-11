@@ -1,0 +1,10 @@
+[project]
+name = "agentic-fleet-manager"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.167.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.56.0",
+]
